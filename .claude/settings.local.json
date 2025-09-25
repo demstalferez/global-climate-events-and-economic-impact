@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /a C:UsersdemstDocumentsGitHubglobal-climate-events-and-economic-impact)",
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(dir \"C:\\Users\\demst\\Documents\\GitHub\\global-climate-events-and-economic-impact\\data\" /b)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,154 @@
+2025-09-25 23:30:45 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:30:45 - __main__ - INFO - Test log message
+2025-09-25 23:35:25 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:35:25 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:35:26 - src.services.data_service - ERROR - Data loading failed: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:26 - src.services.data_service - ERROR - Operation 'Data Loading' failed after 0.027s: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:26 - src.ui.pages - ERROR - Homepage rendering failed: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:32 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:35:32 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:35:32 - src.services.data_service - ERROR - Data loading failed: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:32 - src.services.data_service - ERROR - Operation 'Data Loading' failed after 0.062s: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:32 - src.ui.pages - ERROR - Analytics page rendering failed: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:33 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:35:33 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:35:33 - src.services.data_service - ERROR - Data loading failed: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:33 - src.services.data_service - ERROR - Operation 'Data Loading' failed after 0.071s: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:33 - src.ui.pages - ERROR - Data explorer page rendering failed: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:34 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:35:34 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:35:34 - src.services.data_service - ERROR - Data loading failed: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:34 - src.services.data_service - ERROR - Operation 'Data Loading' failed after 0.072s: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:34 - src.ui.pages - ERROR - Reports page rendering failed: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:36 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:35:36 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:35:36 - src.services.data_service - INFO - Refreshing data...
+2025-09-25 23:35:36 - src.services.data_service - ERROR - Data loading failed: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:36 - src.services.data_service - ERROR - Operation 'Data Loading' failed after 0.055s: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:36 - main - ERROR - Data refresh failed: Failed to load climate data: Missing required columns: ['Country', 'Disaster Type']
+2025-09-25 23:35:36 - src.services.data_service - ERROR - Analytics computation failed: 'Country'
+2025-09-25 23:35:36 - src.services.data_service - ERROR - Operation 'Analytics Computation' failed after 0.001s: Failed to compute analytics: 'Country'
+2025-09-25 23:35:36 - src.ui.pages - ERROR - Reports page rendering failed: Failed to compute analytics: 'Country'
+2025-09-25 23:38:35 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:38:35 - __main__ - INFO - Test log message
+2025-09-25 23:39:06 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:39:06 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:39:06 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:40:36 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:40:36 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:40:37 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:40:37 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:40:45 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:40:45 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:40:45 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:40:45 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:40:55 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:40:55 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:40:55 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:40:55 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:40:57 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:40:57 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:40:58 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:40:58 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:02 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:02 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:02 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:02 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:03 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:03 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:03 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:03 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:11 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:11 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:11 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:11 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:20 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:20 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:20 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:20 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:24 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:24 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:24 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:24 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:25 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:25 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:25 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:25 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:26 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:26 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:27 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:27 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:37 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:37 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:37 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:37 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:41 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:41 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:41 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:41 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:42 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:42 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:42 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:42 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:48 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:48 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:48 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:48 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:41:48 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:41:48 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:41:48 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:41:48 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:46:58 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:46:58 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:46:59 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:46:59 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:47:04 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:47:04 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:47:04 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:47:04 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:47:24 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:47:24 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-25 23:47:24 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-25 23:47:24 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-25 23:59:44 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-25 23:59:44 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:00:29 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:00:29 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:00:30 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:00:30 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:00:37 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:00:37 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:00:37 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:00:37 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:00:42 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:00:42 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:00:42 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:00:42 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:00:43 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:00:43 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:00:43 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:00:43 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:00:44 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:00:44 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:00:44 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:00:44 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:01:02 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:01:02 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:01:02 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:01:02 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:01:07 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:01:07 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:01:07 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:01:07 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:01:08 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:01:08 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:01:09 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:01:09 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:01:09 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:01:09 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:01:09 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:01:09 - src.services.data_service - INFO - Data quality score: 1.00
+2025-09-26 00:01:29 - src.core.logging - INFO - Logging system initialized - Level: INFO
+2025-09-26 00:01:29 - main - INFO - Climate Intelligence Platform initialized successfully
+2025-09-26 00:01:29 - src.services.data_service - INFO - Data loaded successfully: 3000 records
+2025-09-26 00:01:29 - src.services.data_service - INFO - Data quality score: 1.00

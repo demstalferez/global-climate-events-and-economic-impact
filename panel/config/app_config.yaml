@@ -1,0 +1,120 @@
+# Climate Intelligence Platform - Application Configuration
+app:
+  name: "Climate Intelligence Platform"
+  version: "3.0.0"
+  debug: false
+  page_title: "Climate Intelligence Platform"
+  page_icon: "🌍"
+  layout: "wide"
+  sidebar_state: "expanded"
+
+# Data Settings
+data:
+  source_file: "../data/climate_events_prepared.csv"
+  backup_file: "../data/global_climate_events_economic_impact_2020_2025.csv"
+  refresh_interval: 900  # 15 minutes in seconds
+  cache_enabled: true
+  cache_ttl: 3600       # 1 hour in seconds
+  auto_reload: true
+
+# Database Configuration (Future)
+database:
+  enabled: false
+  type: "postgresql"
+  host: "localhost"
+  port: 5432
+  name: "climate_intelligence"
+  user: "climate_user"
+  password: "${DB_PASSWORD}"
+
+# Visualization Settings
+charts:
+  color_scheme: "viridis"
+  alternative_schemes: ["plasma", "inferno", "magma", "cividis"]
+  default_height: 600
+  default_width: 1200
+  animation_enabled: true
+  animation_duration: 1000
+  
+# Interactive Features
+interactivity:
+  enable_filters: true
+  enable_zoom: true
+  enable_hover: true
+  enable_selection: true
+  crossfilter_enabled: true
+
+# Risk Calculation Parameters
+risk:
+  clustering:
+    n_clusters: 5
+    random_state: 42
+    algorithm: "k-means++"
+    max_iter: 300
+  
+  forecasting:
+    confidence_level: 0.95
+    forecast_years: 1
+    method: "linear_regression"
+    include_seasonal: false
+  
+  thresholds:
+    low_risk: 0.0
+    moderate_risk: 0.3
+    high_risk: 0.6
+    extreme_risk: 0.8
+
+# Performance Settings
+performance:
+  enable_caching: true
+  cache_persist: true
+  lazy_loading: true
+  chunk_size: 1000
+  max_memory_usage: "2GB"
+
+# Security Settings
+security:
+  enable_authentication: false  # Set to true for production
+  session_timeout: 3600         # 1 hour
+  max_login_attempts: 5
+  rate_limiting:
+    enabled: false
+    requests_per_minute: 60
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+  max_size: "10MB"
+  backup_count: 5
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+# Monitoring Settings  
+monitoring:
+  enable_health_check: true
+  health_check_interval: 300    # 5 minutes
+  performance_tracking: true
+  error_tracking: true
+  
+# Alert Configuration
+alerts:
+  email_enabled: false
+  slack_enabled: false
+  thresholds:
+    response_time: 5.0          # seconds
+    memory_usage: 80            # percentage
+    error_rate: 5               # percentage
+
+# Export Settings
+export:
+  enable_pdf: true
+  enable_excel: true
+  enable_csv: true
+  max_export_rows: 10000
+
+# API Configuration (Future)
+api:
+  enabled: false
+  base_url: "/api/v1"
+  rate_limit: 1000              # requests per hour
+  authentication_required: true
